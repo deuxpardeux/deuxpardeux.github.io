@@ -1,16 +1,5 @@
 {
   "snow-shop-test": [],
-  "girls-test": [
-    {
-      "position": 6,
-      "title": "The Snow Shop",
-      "subtitle": "Ready for the first snow",
-      "image": "https://cdn.shopify.com/s/files/1/0427/6659/8301/files/J20Z61_2J289_1_e8184b0e-0f04-417d-9a87-1b9b15dff13f.jpg?v=1779140978",
-      "destination": "/collections/the-snow-shop",
-      "valid_from": "2026-09-19",
-      "valid_until": "2026-09-26"
-    }
-  ],
   "girl-tees-and-tops": [
     {
       "position": 44,
@@ -167,7 +156,7 @@
   ],
   "baby-girl-outerwear": [
     {
-      "position": 34,
+      "position": 7,
       "title": "The Snow Shop",
       "subtitle": "Ready for the first snow",
       "image": "https://cdn.shopify.com/s/files/1/0427/6659/8301/files/J20F50B_2J253_1.jpg?v=1783620054",
@@ -224,7 +213,7 @@
   ],
   "baby-boy-outerwear": [
     {
-      "position": 26,
+      "position": 15,
       "title": "The Snow Shop",
       "subtitle": "Ready for the first snow",
       "image": "https://cdn.shopify.com/s/files/1/0427/6659/8301/files/J20W35B_09990_1.jpg?v=1786455154",
@@ -304,7 +293,7 @@
   ],
   "girl-school-backpacks-and-bags": [
     {
-      "position": 24,
+      "position": 6,
       "title": "The Snow Shop",
       "subtitle": "Ready for the first snow",
       "image": "https://cdn.shopify.com/s/files/1/0427/6659/8301/files/J20QA_2J303_1_d19f8e62-dc57-409c-9d91-4894a3f4e155.jpg?v=1779140761",
@@ -383,7 +372,7 @@
   "girl-winter-hats": [],
   "boy-backpacks-and-bags": [
     {
-      "position": 20,
+      "position": 8,
       "title": "The Snow Shop",
       "subtitle": "Ready for the first snow",
       "image": "https://cdn.shopify.com/s/files/1/0427/6659/8301/files/J20ZBL_2J090_1_5997f296-ef50-4221-875f-f6a572dafc65.jpg?v=1777576836",
@@ -842,5 +831,7 @@
       "valid_until": "2026-09-26"
     }
   ],
-  "the-snow-shop": []
+  "the-snow-shop": [],
+  "outerwear": [],
+  "knitwear": []
 }
